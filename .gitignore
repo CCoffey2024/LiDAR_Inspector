@@ -1,0 +1,13 @@
+# .NET and editor state
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local point clouds and inventory exports
+*.[Ll][Aa][Ss]
+*.[Ll][Aa][Zz]
+*.[Cc][Ss][Vv]
+.env
